@@ -4,6 +4,14 @@
 
 ---
 
+**Release Descarga:** [Release](https://github.com/xyvenqorix/PortMarioPC/releases/tag/LacuncheAlphaClassicNESSeriesSuperMarioBros)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows%20PC-blue?style=for-the-badge&logo=windows" alt="Platform Windows">
+  <img src="https://img.shields.io/badge/Status-Lanzamiento%20Oficial-success?style=for-the-badge" alt="Status">
+</p>
+
+
 ## 🌟 CARACTERÍSTICAS DEL PORT
 
 * **Idioma:** Textos e interfaz 100% en **Español**[cite: 1].
