@@ -4,7 +4,7 @@
 
 ---
 
-**Release Descarga:** [Release](https://github.com/xyvenqorix/PortMarioPC/releases/tag/LacuncheAlphaClassicNESSeriesSuperMarioBros)
+**Release Descarga:** [Release](https://github.com/xyvenqorix/Zelda_OoT_PortPC/releases/tag/Zelda_OoT_PortPC)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%20PC-blue?style=for-the-badge&logo=windows" alt="Platform Windows">
