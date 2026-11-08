@@ -11,6 +11,11 @@
   <img src="https://img.shields.io/badge/Status-Lanzamiento%20Oficial-success?style=for-the-badge" alt="Status">
 </p>
 
+## 🖼️ Vista Previa
+
+<p align="center">
+  <img src="https://i.ibb.co/m1YtCwf/Gemini-Generated-Image-66uvvx66uvvx66uv.jpg" alt="Captura del Port en PC" width="85%"/>
+</p>
 
 ## 🌟 CARACTERÍSTICAS DEL PORT
 
