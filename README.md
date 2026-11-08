@@ -38,7 +38,7 @@
 
 | Acción | Tecla Predeterminada |
 | :--- | :--- |
-| **Pantalla Completa** | full screem /all + enter |
+| **Pantalla Completa** | all + enter |
 | **Mover a Link** | Flechas de Dirección / W, A, S, D |
 | **Botón A** (Acción / Hablar) | X |
 | **Botón B** (Ataque con Espada) | C |
