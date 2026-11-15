@@ -11,10 +11,10 @@
   <img src="https://img.shields.io/badge/Status-Lanzamiento%20Oficial-success?style=for-the-badge" alt="Status">
 </p>
 
-## 🖼️ Vista Previa
+## 🖼️ Iamage
 
 <p align="center">
-  <img src="https://i.ibb.co/m1YtCwf/Gemini-Generated-Image-66uvvx66uvvx66uv.jpg" alt="Captura del Port en PC" width="85%"/>
+  <img src="https://i.ibb.co/XZCfSYvD/f5dcaad0-2d7a-4c17-af8c-429fc0895d51.jpg" alt="Captura del Port en PC" width="85%"/>
 </p>
 
 ## 🌟 CARACTERÍSTICAS DEL PORT
@@ -36,15 +36,7 @@
 
 ## 🎮 CONTROLES BÁSICOS (TECLADO)
 
-| Acción | Tecla Predeterminada |
-| :--- | :--- |
-| **Pantalla Completa** | all + enter |
-| **Mover a Link** | Flechas de Dirección / W, A, S, D |
-| **Botón A** (Acción / Hablar) | X |
-| **Botón B** (Ataque con Espada) | C |
-| **Botones C** (C-Arriba, C-Abajo, etc.) | I, K, J, L |
-| **Gatillo Z** (Fijar blanco) | Z |
-| **START** (Pausa / Menú) | Enter |
+ a su gusto y configiracion o use la mia lo que descubra que hace cada una 
 
 *Nota: Puedes personalizar la configuración de los controles en cualquier momento desde los ajustes internos del juego.*
 
